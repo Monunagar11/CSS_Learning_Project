@@ -1,0 +1,6 @@
+/* decendent selector (space) : select an element that is a descendant of another element.
+child selector (>) : Selects an element that is a direct child of another element
+adjecent sibling selector (+): select an element that is immediately preceded by another element.
+general sibling selector (~): Select all elements that are siblings of another element and share the same parent. 
+Universal Selector (*) : Selects all elements.
+*/

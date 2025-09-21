@@ -1,0 +1,52 @@
+body{
+    margin: 0;
+    padding: 0;
+    color: rgb(5, 0, 0);
+}
+h1{
+    font-size: 64px;
+}
+
+p{
+    font-size: 42px;
+}
+
+section{
+    height: 100vh;
+    width: 100%;
+    display: grid;
+    place-items: center;
+    text-align: left;
+    background-color: rgb(216, 218, 243);
+   
+    
+}
+
+.section1{
+    background-image: url(../images/supercar-wallpapers-bugatti-4.jpg);
+    background-attachment: fixed;
+    background-size: 100% auto;
+    background-repeat: no-repeat;
+    
+}
+
+.section2{
+    background-image: url(../images/car_image2.jpeg);
+    background-size: 100% auto;
+    background-repeat: no-repeat;
+    
+}
+
+.section3{
+    background-image: url(../images/car_image3.jpeg);
+    background-attachment: fixed;
+    background-size: 100% auto;
+    background-repeat: no-repeat;
+}
+
+.section4{
+    background-image: url(../images/car_image4.jpeg);
+    background-size: 100% auto;
+    background-repeat: no-repeat;
+   
+}

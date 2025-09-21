@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    
+    background-color: beige;
+    display: grid;
+    place-items: center;
+}
+
+section{
+    width: 50%;
+}
+
+h1{
+    font-size: 54px;
+    font-weight: 900;
+    text-align: left;
+    /* left, right, center,justify */
+    text-decoration-line: underline;
+    /* underline, overline, throughline */
+    text-decoration-color: red;
+    text-decoration-style: solid;
+    /* double, dotted,solid ,wavy, dashed */
+    text-decoration-thickness: 10px;
+
+    text-transform: capitalize;
+    /* uppercase,lowercase,capitalised */
+
+    text-shadow: 2px 2px 3px red;
+    /* text-shadow: offset-x offset-y blur colour */
+    
+
+}
+
+p, a{
+    font-size: 18px;
+    font-weight: 400;
+
+    letter-spacing: 1px;
+    word-spacing: 1px;
+    line-height: 1.6;
+}
+
+a{
+    text-decoration: none;
+    color: rgba(247, 42, 52, 0.99);
+}
+
+p::first-letter{
+    text-transform: uppercase;
+    font-size: 48px;
+    font-weight: 600;
+}

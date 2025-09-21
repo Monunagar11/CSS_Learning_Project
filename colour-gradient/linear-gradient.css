@@ -1,0 +1,17 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+section{
+    width: 100%;
+    height: 100vh;
+     background-image: linear-gradient(blue, green); /*default top to bottom */
+    /* background-image: linear-gradient(to right, green,red,yellow); can specify corners and using 2 corner we can create 
+    gredient daigonally */
+    /* background-image: linear-gradient(155deg, green,red,yellow); using degree we can change the direction of the gredient */
+    /* background-image: linear-gradient(to top right,red,yellow 300px); using pixel we can specify the length of the gradient */
+
+
+}

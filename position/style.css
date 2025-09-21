@@ -1,0 +1,42 @@
+/* position: static; make a div or contanier a simple div contaniar & the properties come with other position
+properties dosn't affect the element 
+
+position: sticky; make the element fixed inside the div it is but but the div goes out of screen the element
+ work as a normal element
+
+ position: fixed; makes the element fixed to the screen
+*/
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 600;
+}
+
+.div-1{
+    height: 50px;
+    width: 100%;
+    background-image: linear-gradient(rgb(59, 108, 141),rgb(6, 51, 117));
+    text-align: center;
+    position: fixed;
+    top: 0;
+    
+}
+
+div{
+    height: 100vh;
+    background-image: linear-gradient(to right top,rgb(87, 218, 87),rgb(2, 83, 46));
+}
+
+.div-3 a{
+    background-color: aqua;
+    padding: 5px 10px;
+    border-radius: 10px;
+    position: sticky;
+    top: 50%;
+}

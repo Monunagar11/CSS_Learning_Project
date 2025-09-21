@@ -1,0 +1,57 @@
+/* tranform properties
+    translate
+    scale
+    rotate
+    skew 
+*/
+
+    /* perspective: 1000px; used for 3D view */
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+}
+
+.contanier{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: inset 1px 1px 1px 2px green;
+    /* perspective: 1000px; */
+}
+
+.box{
+    height: 500px;
+    width: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 1px 1px 5px 3px rgb(146, 5, 5);
+}
+
+.box{
+    transition: all 2s linear;
+}
+
+.box:hover{
+    transform: rotateY(45deg); /*rotateX, rotateY, rotateZ */
+    /* transform-origin: left; */
+    /* transform: translateX(300px); */
+    /* transform: translateY(300px); */
+    /* transform: translate(100px, 100px); */
+    /* translate: 300px 0; new translate css shortent property  */
+    /* transform: scale(2); */
+    /* transform: scaleX(1.5); scaleX, scaleY */
+    /* scale: 2 5; new scale css property */
+    /* transform: skew(20deg, 20deg); skewX, skewY */
+    
+
+}

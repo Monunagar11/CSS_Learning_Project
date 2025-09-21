@@ -1,0 +1,10 @@
+/* specificity used for whose value is applied when we use diffrent 
+class & selector to define some property 
+it work in the order decending order
+
+1. * universal selector
+2. element / pseudo element
+3. class / pseuso class
+4. id
+5. inline css
+6. !important */

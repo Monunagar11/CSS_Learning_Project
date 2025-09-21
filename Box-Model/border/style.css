@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+section{
+    height: 100vh;
+    width: 100%;
+    display: grid;
+    place-items: center;
+}
+
+h1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 54px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    word-spacing: 1px;
+    border: 2px solid royalblue;
+    /*
+    border: 2px 2px 2px 2px: //can specify for each corner border
+    border-top: ;
+    border-left: ;
+    border-right: ;
+    border-bottom: ; */
+}
+
+div{
+    height: 500px;
+    width: 500px;
+    background-image: linear-gradient(to right top, #051937, #004d7a, #008793, #00bf72, #a8eb12);
+    border-radius: 10px 100px;
+    /* 
+    border-top-left-radius: ;
+    & rest same as well for all corners */
+}

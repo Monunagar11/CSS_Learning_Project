@@ -1,0 +1,12 @@
+1. :is, :has, :not, :where
+2. Media query range syntax
+3. Container queries
+4. Accent-color
+5. Aspect ratio
+6. Scroll snap
+7. Individual Transform Properties
+8. CSS nesting
+9. Gap property for Flexbox
+10. CSS logical properties (inline and block)
+11. CSS Writing Mode
+12. :focus-visible

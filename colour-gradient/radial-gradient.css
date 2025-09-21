@@ -1,0 +1,17 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+section{
+    width: 100%;
+    height: 100vh;
+    /* background-image: radial-gradient(green,red); */
+    /* background-image: radial-gradient(circle,green,red); we can use circle or ellipse*/
+    /* background-image: radial-gradient(circle,green,red 30px); */
+    background-image: radial-gradient(circle,green 30%,red 70%); 
+    /* we can specify values in % also */
+    
+
+}

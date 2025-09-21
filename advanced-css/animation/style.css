@@ -1,0 +1,44 @@
+/* animation: name duration timing-function delay iteration-count direction fill-mode; */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    width: 100vw;
+    background-color: rgb(27, 28, 29);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+}
+
+.circle{
+    height: 200px;
+    width: 200px;
+    background-color: rgba(45, 22, 172, 0.952);
+    border-radius: 50%;
+    box-shadow: 0 0 15px 5px rgba(39, 39, 39, 0.788) ,0 0 10px 5px rgba(126, 125, 125, 0.616);
+    margin: 0 20px;
+    animation-name: moveBox;
+    /* animation-timing-function: 2s; */
+    animation-duration: 1s;
+    animation-delay: 0.4s;
+    animation-iteration-count: 4;
+    animation-direction: alternate;
+
+    
+}
+
+@keyframes moveBox {
+    from{
+        translate: 0%;
+        }
+    to{
+        translate: calc(100vw - 240px);
+    }
+    
+}
